@@ -4,6 +4,7 @@ import Layout from "./components/Layout.jsx";
 import HomePage from "./pages/HomePage.jsx";
 import CenterPage from "./pages/CenterPage.jsx";
 import TopicPage, { ChapterPage } from "./pages/TopicPage.jsx";
+import SkillTreePage from "./pages/SkillTreePage.jsx";
 import KraefteRechner from "./tools/KraefteRechner.jsx";
 import SkizzierBoard from "./tools/SkizzierBoard.jsx";
 import UWertRechner from "./tools/UWertRechner.jsx";
@@ -19,6 +20,7 @@ export default function App() {
             <Route path="/center/:centerId" element={<CenterPage />} />
             <Route path="/topic/:topicId" element={<TopicPage />} />
             <Route path="/topic/:topicId/chapter/:chapterIdx" element={<ChapterPage />} />
+            <Route path="/skill-tree" element={<SkillTreePage />} />
             <Route path="/tools/kraefte-rechner" element={<KraefteRechner />} />
             <Route path="/tools/skizzier-board" element={<SkizzierBoard />} />
             <Route path="/tools/u-wert-rechner" element={<UWertRechner />} />
